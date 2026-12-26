@@ -1,8 +1,8 @@
-# ARARTY Plugins
+# Healinga_Arty Plugins
 
 ARARTY ENTERTAINMENT의 영상 제작 플러그인 자료실입니다.
 
-## ARARTY Cinema FX v0.3
+## Healinga_Arty Cinema FX v0.3
 
 영상의 질감, 명암, 색감, 빛 번짐과 필름 입자를 조절하는 효과 플러그인입니다.
 
